@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agrupación Emarul | Emprendedores y Artesanos en Ruta</title>
+    <meta
+      name="description"
+      content="Conoce las próximas ferias en vía pública de Agrupación Emarul y descubre los 10 emprendimientos locales que la integran."
+    />
+
+    <!-- Tipografías Google Fonts: Playfair Display (guiño editorial/cursiva) + Plus Jakarta Sans (lectura limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap 5.3 CSS + Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Hoja de estilos propia -->
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-bs-spy="scroll" data-bs-target="#navbarEmarul" data-bs-offset="90">
+    <!-- 1. BARRA DE NAVEGACIÓN -->
+    <nav
+      id="navbarEmarul"
+      class="navbar navbar-expand-lg sticky-top navbar-emarul"
+    >
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img
+            src="assets/img/logo-emarul.png"
+            alt="Logo Agrupación Emarul"
+            class="navbar-logo"
+          />
+          <span class="brand-text">Agrupación Emarul</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal"
+          aria-controls="menuPrincipal"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            <li class="nav-item">
+              <a class="nav-link" href="#ferias">Próximas Ferias</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#socios">Nuestros Socios</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#quienes-somos">Quiénes Somos</a>
+            </li>
+            <li class="nav-item mt-2 mt-lg-0">
+              <a class="btn btn-emarul-primary btn-sm px-3" href="#contacto"
+                >Contacto</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- 2. PORTADA (HERO) -->
+    <header id="inicio" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <span class="badge-emarul-outline mb-3">
+              <i class="bi bi-geo-alt-fill me-1"></i> Ferias en Vía Pública •
+              Santiago
+            </span>
+            <h1 class="hero-title mb-3">
+              Arte, oficio y creación local en
+              <span class="text-accent-italic">un solo lugar</span>.
+            </h1>
+            <p class="hero-subtitle mb-4">
+              Somos una agrupación de 10 emprendimientos de rubros exclusivos.
+              Visítanos en nuestras próximas fechas en terreno o contacta
+              directamente a cada expositor.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#ferias" class="btn btn-emarul-primary btn-lg">
+                <i class="bi bi-calendar-event me-2"></i>Ver próximas ferias
+              </a>
+              <a href="#socios" class="btn btn-emarul-outline btn-lg">
+                Conocer a los socios
+              </a>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="hero-image-wrapper">
+              <!-- Reemplazar src por foto real de la agrupación -->
+              <img
+                src="https://placehold.co/800x560/1A1817/F5EFE6?text=Foto+Grupal+Agrupaci%C3%B3n+Emarul"
+                alt="Puestos de Agrupación Emarul en feria"
+                class="img-fluid rounded-4 shadow-sm"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. CALENDARIO DE FERIAS -->
+    <section id="ferias" class="section-padding section-beige-alt">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-kicker">Agenda en Terreno</span>
+          <h2 class="section-title">Próximas Ferias</h2>
+          <p class="section-desc">
+            Encuéntranos en la vía pública. Revisa qué socios participarán en
+            cada fecha.
+          </p>
+        </div>
+
+        <!-- Tarjetas de Próximas Ferias -->
+        <div class="row g-4 mb-5">
+          <!-- Feria 1 (Activa / En curso) -->
+          <div class="col-lg-6">
+            <article class="card feria-card h-100">
+              <div class="card-body p-4 d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start gap-2 mb-3"
+                >
+                  <span class="status-badge status-active">
+                    <span class="pulse-dot"></span> En curso
+                  </span>
+                  <span class="feria-date-pill">
+                    <i class="bi bi-calendar3 me-1"></i> 7 al 17 de Diciembre,
+                    2026
+                  </span>
+                </div>
+
+                <h3 class="feria-title">Feria Navideña Estado con Alameda</h3>
+
+                <ul class="list-unstyled feria-meta mb-3">
+                  <li>
+                    <i class="bi bi-clock"></i> <strong>Horario:</strong> 10:00
+                    a 19:30 hrs
+                  </li>
+                  <li>
+                    <i class="bi bi-pin-map"></i>
+                    <strong>Ubicación:</strong> Paseo Estado esquina Av.
+                    Libertador Bernardo O'Higgins, Santiago Centro
+                  </li>
+                </ul>
+
+                <div class="asistentes-box mt-auto mb-3">
+                  <p class="asistentes-label mb-2">
+                    <i class="bi bi-people-fill me-1"></i> Socios presentes en
+                    esta fecha:
+                  </p>
+                  <div class="d-flex flex-wrap gap-1">
+                    <a href="#socio-selva" class="chip-socio">Selva de Papel</a>
+                    <a href="#socio-joyeria" class="chip-socio"
+                      >Joyería y Orfebrería</a
+                    >
+                    <a href="#socio-sal" class="chip-socio">Sal Gourmet</a>
+                    <a href="#socio-galletas" class="chip-socio"
+                      >Galletas Artesanales</a
+                    >
+                    <a href="#socio-3d" class="chip-socio">Impresión 3D</a>
+                    <a href="#socio-marroquineria" class="chip-socio"
+                      >Marroquinería</a
+                    >
+                  </div>
+                </div>
+
+                <a
+                  href="https://maps.google.com/?q=Estado+con+Alameda+Santiago"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-emarul-dark w-100"
+                >
+                  <i class="bi bi-map me-2"></i>Cómo llegar (Google Maps)
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Feria 2 (Confirmada / Próxima) -->
+          <div class="col-lg-6">
+            <article class="card feria-card h-100">
+              <div class="card-body p-4 d-flex flex-column">
+                <div
+                  class="d-flex justify-content-between align-items-start gap-2 mb-3"
+                >
+                  <span class="status-badge status-upcoming"> Confirmada </span>
+                  <span class="feria-date-pill">
+                    <i class="bi bi-calendar3 me-1"></i> 20 al 23 de Diciembre,
+                    2026
+                  </span>
+                </div>
+
+                <h3 class="feria-title">
+                  Especial Regalos con Sentido — Plaza de Armas
+                </h3>
+
+                <ul class="list-unstyled feria-meta mb-3">
+                  <li>
+                    <i class="bi bi-clock"></i> <strong>Horario:</strong> 10:30
+                    a 20:00 hrs
+                  </li>
+                  <li>
+                    <i class="bi bi-pin-map"></i>
+                    <strong>Ubicación:</strong> Costado Correo Central, Plaza de
+                    Armas, Santiago Centro
+                  </li>
+                </ul>
+
+                <div class="asistentes-box mt-auto mb-3">
+                  <p class="asistentes-label mb-2">
+                    <i class="bi bi-people-fill me-1"></i> Socios presentes en
+                    esta fecha:
+                  </p>
+                  <div class="d-flex flex-wrap gap-1">
+                    <a href="#socio-tribal" class="chip-socio"
+                      >Artesanía Tribal</a
+                    >
+                    <a href="#socio-calcetas" class="chip-socio"
+                      >Calcetas y Hadas</a
+                    >
+                    <a href="#socio-plantas" class="chip-socio"
+                      >Plantas y Jardinería</a
+                    >
+                    <a href="#socio-bolsos" class="chip-socio"
+                      >Bolsos y Carteras</a
+                    >
+                    <a href="#socio-selva" class="chip-socio">Selva de Papel</a>
+                  </div>
+                </div>
+
+                <a
+                  href="https://maps.google.com/?q=Plaza+de+Armas+Santiago"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-emarul-dark w-100"
+                >
+                  <i class="bi bi-map me-2"></i>Cómo llegar (Google Maps)
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Historial de Ferias Realizadas (Acordeón) -->
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="accordion accordion-emarul" id="accordionHistorial">
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseHistorial"
+                    aria-expanded="false"
+                    aria-controls="collapseHistorial"
+                  >
+                    <i class="bi bi-clock-history me-2 text-accent"></i> Ver
+                    historial de ferias realizadas (2025 – 2026)
+                  </button>
+                </h2>
+                <div
+                  id="collapseHistorial"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionHistorial"
+                >
+                  <div class="accordion-body">
+                    <div class="table-responsive">
+                      <table
+                        class="table table-borderless align-middle mb-0 historial-table"
+                      >
+                        <thead>
+                          <tr>
+                            <th>Fecha</th>
+                            <th>Evento / Feria</th>
+                            <th>Ubicación</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          <tr>
+                            <td><strong>Nov 2026</strong></td>
+                            <td>Feria Día del Cartero — Correos de Chile</td>
+                            <td>Plaza de Armas, Santiago Centro</td>
+                          </tr>
+                          <tr>
+                            <td><strong>Oct 2026</strong></td>
+                            <td>Encuentro Primaveral de Emprendedores</td>
+                            <td>Paseo Bandera, Santiago Centro</td>
+                          </tr>
+                          <tr>
+                            <td><strong>Sep 2026</strong></td>
+                            <td>Feria Costumbrista y Artesanal</td>
+                            <td>Barrio Lastarria, Santiago</td>
+                          </tr>
+                          <tr>
+                            <td><strong>May 2026</strong></td>
+                            <td>Feria Día de la Madre</td>
+                            <td>Paseo Bulnes, Santiago Centro</td>
+                          </tr>
+                        </tbody>
+                      </table>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- 4. VITRINA DE SOCIOS (10 RUBROS EXCLUSIVOS) -->
+    <section id="socios" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5">
+          <span class="section-kicker">Vitrina Oficial</span>
+          <h2 class="section-title">Nuestros 10 Socios</h2>
+          <p class="section-desc">
+            Cada emprendimiento representa un rubro único dentro de la
+            agrupación. Haz clic en sus redes para ver catálogos completos y
+            encargar.
+          </p>
+        </div>
+
+        <!-- Grilla responsiva: 1 col móvil, 2 col tablet, 3 col escritorio (última fila centrada) -->
+        <div class="row g-4 justify-content-center">
+
+          <!-- 1. Papelería y accesorios (Selva de Papel) -->
+          <div class="col-md-6 col-lg-4" id="socio-selva">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="estilos_propios/socios/selva_de_papel/productos-selvadepapel.jpg"
+                  class="card-img-top"
+                  alt="Selva de Papel - Papelería y accesorios"
+                />
+                <span class="rubro-badge">Papelería y Accesorios</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="estilos_propios/socios/selva_de_papel/logo-selvadepapel.jpg"
+                    alt="Logo Selva de Papel"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Selva de Papel</h3>
+                </div>
+                <p class="socio-desc">
+                  Libretas temáticas anilladas y cosidas a mano, stickers
+                  troquelados, marcapáginas magnéticos, pins y bisutería tejida
+                  en mostacillas.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="https://instagram.com/selvadepapel_"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="https://selvadepapel.cl"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-icon btn-social-web"
+                    aria-label="Web"
+                    ><i class="bi bi-globe"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 2. Calcetas temáticas y hadas de porcelana -->
+          <div class="col-md-6 col-lg-4" id="socio-calcetas">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Calcetas+y+Hadas+de+Porcelana"
+                  class="card-img-top"
+                  alt="Calcetas temáticas y hadas de porcelana"
+                />
+                <span class="rubro-badge"
+                  >Calcetas Temáticas y Hadas de Porcelana</span
+                >
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=CH"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 2</h3>
+                </div>
+                <p class="socio-desc">
+                  Calcetas ilustradas con diseños originales y delicadas hadas
+                  decorativas modeladas y pintadas a mano en porcelana fría.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 3. Impresión 3D -->
+          <div class="col-md-6 col-lg-4" id="socio-3d">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Impresi%C3%B3n+3D"
+                  class="card-img-top"
+                  alt="Impresión 3D"
+                />
+                <span class="rubro-badge">Impresión 3D</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=3D"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 3</h3>
+                </div>
+                <p class="socio-desc">
+                  Figuras articuladas, soportes funcionales, decoración geek y
+                  accesorios personalizados fabricados mediante impresión 3D de
+                  alta precisión.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 4. Galletas artesanales -->
+          <div class="col-md-6 col-lg-4" id="socio-galletas">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Galletas+Artesanales"
+                  class="card-img-top"
+                  alt="Galletas artesanales"
+                />
+                <span class="rubro-badge">Galletas Artesanales</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=GA"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 4</h3>
+                </div>
+                <p class="socio-desc">
+                  Galletería horneada con recetas caseras, ingredientes
+                  seleccionados y opciones decoradas ideales para regalar o
+                  acompañar el té.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 5. Joyería y orfebrería en metales -->
+          <div class="col-md-6 col-lg-4" id="socio-joyeria">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Joyer%C3%ADa+y+Orfebrer%C3%ADa"
+                  class="card-img-top"
+                  alt="Joyería y orfebrería en metales"
+                />
+                <span class="rubro-badge">Joyería y Orfebrería en Metales</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=JO"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 5</h3>
+                </div>
+                <p class="socio-desc">
+                  Piezas únicas forjadas a mano en plata, cobre y bronce con
+                  piedras naturales. Diseño de autor atemporal y durable.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 6. Plantas y artículos de jardinería -->
+          <div class="col-md-6 col-lg-4" id="socio-plantas">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Plantas+y+Jardiner%C3%ADa"
+                  class="card-img-top"
+                  alt="Plantas y artículos de jardinería"
+                />
+                <span class="rubro-badge">Plantas y Jardinería</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=PJ"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 6</h3>
+                </div>
+                <p class="socio-desc">
+                  Plantas de interior y exterior, suculentas, maceteros
+                  decorativos, sustratos y accesorios para crear tu rincón verde
+                  en casa.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 7. Sal gourmet saborizada -->
+          <div class="col-md-6 col-lg-4" id="socio-sal">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Sal+Gourmet+Saborizada"
+                  class="card-img-top"
+                  alt="Sal gourmet saborizada"
+                />
+                <span class="rubro-badge">Sal Gourmet Saborizada</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=SG"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 7</h3>
+                </div>
+                <p class="socio-desc">
+                  Sales de mar artesanales infusionadas con hierbas, especias,
+                  merquén y cítricos naturales para realzar cada preparación en
+                  la cocina.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 8. Artesanía tribal y ropa de la India -->
+          <div class="col-md-6 col-lg-4" id="socio-tribal">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Artesan%C3%ADa+Tribal+e+India"
+                  class="card-img-top"
+                  alt="Artesanía tribal y ropa de la India"
+                />
+                <span class="rubro-badge"
+                  >Artesanía Tribal e Indumentaria India</span
+                >
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=AT"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 8</h3>
+                </div>
+                <p class="socio-desc">
+                  Textiles tradicionales, prendas fluidas importadas
+                  directamente de la India y piezas de artesanía tribal
+                  seleccionadas a mano.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 9. Bolsos y carteras -->
+          <div class="col-md-6 col-lg-4" id="socio-bolsos">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Bolsos+y+Carteras"
+                  class="card-img-top"
+                  alt="Bolsos y carteras"
+                />
+                <span class="rubro-badge">Bolsos y Carteras</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=BC"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 9</h3>
+                </div>
+                <p class="socio-desc">
+                  Carteras, mochilas, bananos y bolsos confeccionados con telas
+                  resistentes, estampados con personalidad y terminaciones
+                  cuidadas.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- 10. Marroquinería -->
+          <div class="col-md-6 col-lg-4" id="socio-marroquineria">
+            <article class="card socio-card h-100">
+              <div class="socio-img-wrapper">
+                <img
+                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Marroquiner%C3%ADa"
+                  class="card-img-top"
+                  alt="Marroquinería"
+                />
+                <span class="rubro-badge">Marroquinería</span>
+              </div>
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <img
+                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=MQ"
+                    alt="Logo socio"
+                    class="socio-avatar"
+                  />
+                  <h3 class="socio-name mb-0">Nombre Marca 10</h3>
+                </div>
+                <p class="socio-desc">
+                  Billeteras, tarjeteros, cinturones, estuches y accesorios
+                  trabajados artesanalmente con técnicas tradicionales de
+                  talabartería.
+                </p>
+                <div class="socio-links mt-auto pt-3">
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-ig"
+                    ><i class="bi bi-instagram me-1"></i> Instagram</a
+                  >
+                  <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-social-wa"
+                    aria-label="WhatsApp"
+                    ><i class="bi bi-whatsapp"></i
+                  ></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. QUIÉNES SOMOS -->
+    <section id="quienes-somos" class="section-padding section-dark">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-kicker text-accent">Nuestra Agrupación</span>
+            <h2 class="section-title text-white mb-4">Quiénes Somos</h2>
+            <!-- Texto provisional para que la directiva lo ajuste -->
+            <p class="text-light-beige mb-3">
+              <strong>Agrupación Emarul</strong> nace de la unión de
+              emprendedores y artesanos dedicados a llevar productos hechos con
+              dedicación directamente al espacio público.
+            </p>
+            <p class="text-light-beige mb-0">
+              Nos caracterizamos por una curaduría de
+              <strong>10 rubros distintos y complementarios</strong>,
+              garantizando variedad para quienes nos visitan en cada feria y un
+              trabajo colaborativo y ordenado junto a municipios y
+              organizaciones culturales.
+            </p>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-sm-4">
+                <div class="stat-box">
+                  <span class="stat-number">10</span>
+                  <span class="stat-label">Rubros Exclusivos</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="stat-box">
+                  <span class="stat-number"
+                    ><i class="bi bi-shop-window"></i
+                  ></span>
+                  <span class="stat-label">Ferias en Vía Pública</span>
+                </div>
+              </div>
+              <div class="col-sm-4">
+                <div class="stat-box">
+                  <span class="stat-number"
+                    ><i class="bi bi-hand-thumbs-up"></i
+                  ></span>
+                  <span class="stat-label">Trato Directo con Creadores</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACTO E INVITACIONES A FERIAS -->
+    <section id="contacto" class="section-padding section-beige-alt">
+      <div class="container">
+        <div class="row g-5 align-items-start">
+          <!-- Columna izquierda: Canales directos -->
+          <div class="col-lg-5">
+            <span class="section-kicker">Conversemos</span>
+            <h2 class="section-title mb-3">Contacto Directiva</h2>
+            <p class="mb-4">
+              ¿Organizas una feria, evento cultural o espacio municipal y te
+              gustaría invitar a Agrupación Emarul? Escríbenos directamente o
+              completa el formulario.
+            </p>
+
+            <div class="d-grid gap-3 mb-4">
+              <a
+                href="https://wa.me/56900000000?text=Hola%20Agrupaci%C3%B3n%20Emarul%2C%20les%20escribo%20para..."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-emarul-primary btn-lg text-start d-flex align-items-center justify-content-between"
+              >
+                <span
+                  ><i class="bi bi-whatsapp me-2"></i> WhatsApp Directiva</span
+                >
+                <i class="bi bi-arrow-up-right"></i>
+              </a>
+
+              <button
+                type="button"
+                id="btnCopiarCorreo"
+                data-email="contacto@agrupacionemarul.cl"
+                class="btn btn-emarul-outline btn-lg text-start d-flex align-items-center justify-content-between"
+              >
+                <span
+                  ><i class="bi bi-envelope me-2"></i>
+                  <span id="textoCorreo"
+                    >contacto@agrupacionemarul.cl</span
+                  ></span
+                >
+                <span class="badge bg-dark text-white small" id="badgeCopiado"
+                  >Copiar</span
+                >
+              </button>
+            </div>
+          </div>
+
+          <!-- Columna derecha: Espacio para Google Form embebido -->
+          <div class="col-lg-7">
+            <div class="form-embed-card">
+              <h3 class="h5 fw-bold mb-2">
+                Formulario de Invitación o Consulta
+              </h3>
+              <p class="small text-muted mb-3">
+                Déjanos tus datos y la directiva te responderá a la brevedad.
+              </p>
+
+              <!-- REEMPLAZAR ESTE BLOQUE POR EL IFRAME DE GOOGLE FORMS -->
+              <div class="google-form-placeholder">
+                <i class="bi bi-ui-checks fs-1 text-accent mb-2"></i>
+                <p class="fw-semibold mb-1">
+                  Aquí va incrustado tu Google Form
+                </p>
+                <p class="small text-muted mb-0">
+                  En Google Forms:
+                  <em
+                    >Enviar → Ícono &lt; &gt; (Insertar HTML) → Copiar y pegar
+                    el &lt;iframe&gt; aquí</em
+                  >.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PIE DE PÁGINA -->
+    <footer class="footer-emarul">
+      <div class="container">
+        <div class="row align-items-center gy-3">
+          <div class="col-md-4 d-flex align-items-center gap-2">
+            <img
+              src="assets/img/logo-emarul.png"
+              alt="Logo Emarul"
+              class="footer-logo"
+            />
+            <span class="fw-bold text-white">Agrupación Emarul</span>
+          </div>
+          <div class="col-md-4 text-md-center">
+            <a href="#inicio" class="footer-link mx-2">Inicio</a>
+            <a href="#ferias" class="footer-link mx-2">Ferias</a>
+            <a href="#socios" class="footer-link mx-2">Socios</a>
+            <a href="#contacto" class="footer-link mx-2">Contacto</a>
+          </div>
+          <div class="col-md-4 text-md-end">
+            <span class="small text-light-beige"
+              >© 2026 Agrupación Emarul • Santiago, Chile</span
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- JS propio -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
