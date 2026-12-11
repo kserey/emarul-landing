@@ -336,7 +336,7 @@
 
 <!-- 4. VITRINA DE SOCIOS (10 RUBROS EXCLUSIVOS) -->
     <section id="socios" class="section-padding">
-      <div class="container">
+      <div class="container container-socios">
         <div class="section-header text-center mb-5">
           <span class="section-kicker">Vitrina Oficial</span>
           <h2 class="section-title">Nuestros Socios</h2>
@@ -348,10 +348,10 @@
         </div>
 
         <!-- Grilla responsiva: 1 col móvil, 2 col tablet, 3 col escritorio (última fila centrada) -->
-        <div class="row g-4 justify-content-center">
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-5 g-3 justify-content-center">
 
           <!-- 1. Papelería y accesorios (Selva de Papel) -->
-          <div class="col-md-6 col-lg-4" id="socio-selva">
+          <div class="col" id="socio-selva">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -397,7 +397,7 @@
           </div>
 
           <!-- 2. Calcetas temáticas y hadas de porcelana -->
-          <div class="col-md-6 col-lg-4" id="socio-calcetas">
+          <div class="col" id="socio-calcetas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -444,7 +444,7 @@
           </div>
 
           <!-- 3. Impresión 3D -->
-          <div class="col-md-6 col-lg-4" id="socio-3d">
+          <div class="col" id="socio-3d">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -490,7 +490,7 @@
           </div>
 
           <!-- 4. Galletas artesanales -->
-          <div class="col-md-6 col-lg-4" id="socio-galletas">
+          <div class="col" id="socio-galletas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -536,7 +536,7 @@
           </div>
 
           <!-- 5. Joyería y orfebrería en metales -->
-          <div class="col-md-6 col-lg-4" id="socio-joyeria">
+          <div class="col" id="socio-joyeria">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -581,7 +581,7 @@
           </div>
 
           <!-- 6. Plantas y artículos de jardinería -->
-          <div class="col-md-6 col-lg-4" id="socio-plantas">
+          <div class="col" id="socio-plantas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -627,7 +627,7 @@
           </div>
 
           <!-- 7. Sal gourmet saborizada -->
-          <div class="col-md-6 col-lg-4" id="socio-sal">
+          <div class="col" id="socio-sal">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -673,7 +673,7 @@
           </div>
 
           <!-- 8. Artesanía tribal y ropa de la India -->
-          <div class="col-md-6 col-lg-4" id="socio-tribal">
+          <div class="col" id="socio-tribal">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -721,7 +721,7 @@
           </div>
 
           <!-- 9. Bolsos y carteras -->
-          <div class="col-md-6 col-lg-4" id="socio-bolsos">
+          <div class="col" id="socio-bolsos">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -767,7 +767,7 @@
           </div>
 
           <!-- 10. Marroquinería -->
-          <div class="col-md-6 col-lg-4" id="socio-marroquineria">
+          <div class="col" id="socio-marroquineria">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -995,16 +995,12 @@
       </div>
     </section>
 
-    <!-- 7. PIE DE PÁGINA -->
+  <!-- 7. PIE DE PÁGINA -->
     <footer class="footer-emarul">
       <div class="container">
         <div class="row align-items-center gy-3">
           <div class="col-md-4 d-flex align-items-center gap-2">
-            <img
-              src="assets/img/logo-emarul.png"
-              alt="Logo Emarul"
-              class="footer-logo"
-            />
+            <img src="assets/img/logo-emarul.png" alt="Logo Emarul" class="footer-logo">
             <span class="fw-bold text-white">Agrupación Emarul</span>
           </div>
           <div class="col-md-4 text-md-center">
@@ -1014,9 +1010,11 @@
             <a href="#contacto" class="footer-link mx-2">Contacto</a>
           </div>
           <div class="col-md-4 text-md-end">
-            <span class="small text-light-beige"
-              >© 2026 Agrupación Emarul • Santiago, Chile</span
-            >
+            <span class="d-block small text-light-beige">© 2026 Agrupación Emarul • Santiago, Chile</span>
+            <span class="d-block dev-credit mt-1">
+              Sitio desarrollado por
+              <a href="mailto:iserey.dev@gmail.com" class="dev-link">ISerey</a>
+            </span>
           </div>
         </div>
       </div>

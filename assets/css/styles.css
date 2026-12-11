@@ -496,3 +496,31 @@ body {
 .footer-link:hover {
   color: var(--accent-red);
 }
+
+.dev-credit {
+  font-size: 0.78rem;
+  color: #A89F91;
+}
+
+.dev-link {
+  color: #E2D9CB;
+  text-decoration: none;
+  font-weight: 600;
+  border-bottom: 1px dotted #A89F91;
+  transition: all 0.2s ease;
+}
+
+.dev-link:hover {
+  color: var(--accent-red);
+  border-bottom-color: var(--accent-red);
+}
+
+
+/* Ensancha la vitrina de 5 columnas en monitores grandes */
+@media (min-width: 1400px) {
+  .container-socios {
+    max-width: 1640px;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
