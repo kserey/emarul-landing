@@ -129,6 +129,7 @@
 
         <!-- Tarjetas de Próximas Ferias -->
         <div class="row g-4 mb-5 justify-content-center">
+          
           <!-- Feria 1 (Activa / En curso) -->
           <div class="col-lg-6">
             <article class="card feria-card h-100">
@@ -164,7 +165,7 @@
                   <div class="d-flex flex-wrap gap-1">
                     <a href="#socio-selva" class="chip-socio">Selva de Papel</a>
                     <a href="#socio-3d" class="chip-socio">Aventura 3D</a>
-                    <a href="#socio-sal" class="chip-socio">socio3</a>
+                    <a href="#socio-nea" class="chip-socio">Nea Joyas</a>
                     <a href="#socio-galletas" class="chip-socio">socio4</a>
                     <a href="#socio-3d" class="chip-socio">socio5</a>
                     <a href="#socio-" class="chip-socio">socio6</a>
@@ -323,7 +324,7 @@
       </div>
     </section>
 
-<!-- 4. VITRINA DE SOCIOS (10 RUBROS EXCLUSIVOS) -->
+<!-- 4. VITRINA DE SOCIOS -->
     <section id="socios" class="section-padding">
       <div class="container container-socios">
         <div class="section-header text-center mb-5">
@@ -336,10 +337,10 @@
           </p>
         </div>
 
-        <!-- Grilla responsiva: 1 col móvil, 2 col tablet, 3 col escritorio (última fila centrada) -->
+        <!-- CARDS SOCIOS -->
         <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 row-cols-xl-5 g-3 justify-content-center">
 
-          <!-- 1. Papelería y accesorios (Selva de Papel) -->
+          <!-- 1. SELVA DE PAPEL -->
           <div class="col" id="socio-selva">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
@@ -351,7 +352,7 @@
                     <button type="button" data-bs-target="#carouselSelva" data-bs-slide-to="2" aria-label="Foto 3"></button>
                   </div>
 
-                  <!-- Imágenes (hasta 5) -->
+                  <!-- Productos -->
                   <div class="carousel-inner">
                     <div class="carousel-item active">
                       <img src="estilos_propios/socios/selva_de_papel/productos-selvadepapel_1.jpeg" class="d-block w-100 card-img-top" alt="Selva de Papel - Producto 1" loading="lazy" />
@@ -408,7 +409,7 @@
             </article>
           </div>
 
-          <!-- 2. Calcetas temáticas y hadas de porcelana -->
+          <!-- 2. Calcetas temáticas y hadas de porcelana
           <div class="col" id="socio-calcetas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
@@ -453,9 +454,9 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
-          <!-- 3. Impresión 3D -->
+          <!-- 3. AVENTURA 3D -->
           <div class="col" id="socio-3d">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
@@ -466,7 +467,7 @@
                     <button type="button" data-bs-target="#carousel3D" data-bs-slide-to="1" aria-label="Foto 2"></button>
                   </div>
 
-                  <!-- Imágenes (hasta 5) -->
+                  <!-- Productos -->
                   <div class="carousel-inner">
                     <div class="carousel-item active">
                       <img src="estilos_propios/socios/aventura_3d/productos-aventura3d.jpg" class="d-block w-100 card-img-top" alt="Aventura 3D - Producto 1" loading="lazy" />
@@ -512,7 +513,7 @@
             </article>
           </div>
 
-          <!-- 4. Galletas artesanales -->
+          <!-- 4. Galletas artesanales
           <div class="col" id="socio-galletas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
@@ -556,42 +557,71 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
-          <!-- 5. Joyería y orfebrería en metales -->
-          <div class="col" id="socio-joyeria">
+          <!-- 5. NEA JOYAS -->
+          <div class="col" id="socio-nea">
             <article class="card socio-card h-100">
-              <div class="socio-img-wrapper">
-                <img
-                  src="https://placehold.co/600x420/EAE0D5/1A1817?text=Joyer%C3%ADa+y+Orfebrer%C3%ADa"
-                  class="card-img-top"
-                  alt="Joyería y orfebrería en metales"
-                />
-                <span class="rubro-badge">Joyería y Orfebrería en Metales</span>
+               <div class="socio-img-wrapper">
+                <div id="carouselNea" class="carousel slide socio-carousel" data-bs-touch="true">
+
+                  <!-- Indicadores (puntitos) -->
+                  <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselNea" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Foto 1"></button>
+                    <button type="button" data-bs-target="#carouselNea" data-bs-slide-to="1" aria-label="Foto 2"></button>
+                    <button type="button" data-bs-target="#carouselNea" data-bs-slide-to="2" aria-label="Foto 3"></button>
+                    <button type="button" data-bs-target="#carouselNea" data-bs-slide-to="3" aria-label="Foto 4"></button>
+                  </div>
+
+                  <!-- Productos -->
+                  <div class="carousel-inner">
+                    <div class="carousel-item active">
+                      <img src="estilos_propios/socios/nea_joyas/productos-nea1.jpg" class="d-block w-100 card-img-top" alt="Nea - Producto 1" loading="lazy" />
+                    </div>
+                    <div class="carousel-item">
+                      <img src="estilos_propios/socios/nea_joyas/productos-nea2.jpg" class="d-block w-100 card-img-top" alt="Nea - Producto 2" loading="lazy" />
+                    </div>
+                    <div class="carousel-item">
+                      <img src="estilos_propios/socios/nea_joyas/productos-nea3.jpg" class="d-block w-100 card-img-top" alt="Nea - Producto 3" loading="lazy" />
+                    </div>
+                    <div class="carousel-item">
+                      <img src="estilos_propios/socios/nea_joyas/productos-nea4.jpg" class="d-block w-100 card-img-top" alt="Nea - Producto 4" loading="lazy" />
+                    </div>
+                  </div>
+
+                  <!-- Flechas anterior / siguiente -->
+                  <button class="carousel-control-prev" type="button" data-bs-target="#carouselNea" data-bs-slide="prev" aria-label="Anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                  </button>
+                  <button class="carousel-control-next" type="button" data-bs-target="#carouselNea" data-bs-slide="next" aria-label="Siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+                <span class="rubro-badge">Orfebrería artesanal</span>
               </div>
               <div class="card-body d-flex flex-column">
                 <div class="d-flex align-items-center gap-3 mb-3">
                   <img
-                    src="https://placehold.co/80x80/1A1817/FFFFFF?text=JO"
+                    src="estilos_propios/socios/nea_joyas/logo-nea_joyas.jpg"
                     alt="Logo socio"
                     class="socio-avatar"
                   />
-                  <h3 class="socio-name mb-0">Nombre Marca 5</h3>
+                  <h3 class="socio-name mb-0">Nea Joyas Taller Orfebre</h3>
                 </div>
                 <p class="socio-desc">
-                  Piezas únicas forjadas a mano en plata, cobre y bronce con
-                  piedras naturales. Diseño de autor atemporal y durable.
+                  <strong>Piezas únicas en metales forjados a mano.</strong>
+                  <br>Diseños que conectan con las texturas de la naturaleza. Más allá de un accesorio, creamos objetos con identidad y estilo. 
                 </p>
                 <div class="socio-links mt-auto pt-3">
                   <a
-                    href="#"
+                    href="https://instagram.com/nea_joyas_tallerorfebre"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-social-ig"
                     ><i class="bi bi-instagram me-1"></i> Instagram</a
                   >
                   <a
-                    href="#"
+                    href="https://wa.me/56996393298"
                     target="_blank"
                     rel="noopener noreferrer"
                     class="btn btn-social-wa"
@@ -603,7 +633,7 @@
             </article>
           </div>
 
-          <!-- 6. Plantas y artículos de jardinería -->
+          <!-- 6. Plantas y artículos de jardinería
           <div class="col" id="socio-plantas">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
@@ -647,10 +677,10 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
           <!-- 7. Sal gourmet saborizada -->
-          <div class="col" id="socio-sal">
+          <!-- <div class="col" id="socio-sal">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -693,10 +723,10 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
           <!-- 8. Artesanía tribal y ropa de la India -->
-          <div class="col" id="socio-tribal">
+          <!-- <div class="col" id="socio-tribal">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -741,10 +771,10 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
           <!-- 9. Bolsos y carteras -->
-          <div class="col" id="socio-bolsos">
+          <!-- <div class="col" id="socio-bolsos">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -787,10 +817,10 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
           <!-- 10. Marroquinería -->
-          <div class="col" id="socio-marroquineria">
+          <!-- <div class="col" id="socio-marroquineria">
             <article class="card socio-card h-100">
               <div class="socio-img-wrapper">
                 <img
@@ -833,7 +863,7 @@
                 </div>
               </div>
             </article>
-          </div>
+          </div> -->
 
         </div>
 
